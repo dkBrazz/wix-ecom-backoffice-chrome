@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wix Ecom Backoffice</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <h1>Wix Ecom Backoffice</h1>
+        <p id="status" class="status">Checking current tab...</p>
+      </header>
+
+      <section id="details" class="details" hidden>
+        <div class="field">
+          <span class="label">Site</span>
+          <span id="siteSlug" class="value"></span>
+        </div>
+        <div class="field">
+          <span class="label">Site ID</span>
+          <span id="siteId" class="value mono"></span>
+        </div>
+        <div class="field">
+          <span class="label">Order ID</span>
+          <span id="orderId" class="value mono"></span>
+        </div>
+      </section>
+
+      <section id="actions" class="actions" hidden>
+        <button id="openDebug" class="primary" type="button">Open in BO</button>
+      </section>
+    </main>
+
+    <script src="../shared/urlParser.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
